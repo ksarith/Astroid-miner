@@ -171,9 +171,9 @@ Order-of-magnitude estimates:
 - NASA ISRU studies (concentrator-based processing)
 - Space-based solar power demonstrations (ESA SOLARIS)
 - Internal links:
-  - `vision-philosophy/Rogue_unit_management.md`
+  - `vision-philosophy/rogue-unit-management.md`
   - `delta-v_and_reaction_mass_economy.md`
-  - `superconductor_interconnect_proposal.md`
+  - `superconductor-interconnect-proposal.md`
 
 ---
 
