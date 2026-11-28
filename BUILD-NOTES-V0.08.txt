@@ -1,0 +1,39 @@
+ASTROID-MINER V0.08 STAGED BUILD NOTES (2026-11-27)
+Status: STAGED ONLY. Nothing has been written to any GitHub repository.
+Built by Claude under Ksarith's Gate 5 rulings (Notion protocol page; Drive Worklog worklog-2026-11-27-h-rulings).
+
+BASE
+AstroidMinerV0.07-validator-hardened.zip, sha256 7a5ddc283a265ecbe6cb2585c88d7eb784f6782a27363ee909ff7c825cbe6d61, 72 files, zip layout (ruling 1).
+
+RESULT
+75 content files + build_manifest_v0.08.json. registry.yaml: 72 entries (V0.07 had 69).
+Checks run on the built tree:
+- tools/validate_registry.py: OK, 72 entries consistent.
+- pytest tests/: 29 passed, 6 subtests.
+- tools/verify_manifest.py: OK, 75 files match (run on a copy without the manifest; inside the tree it lists the manifest itself as ADDED and still exits 0).
+
+CHANGES vs V0.07 (6 files edited, 3 added, 1 manifest)
+Ruling 2, ethics restored, each block marked PENDING FURTHER REVIEW:
+  vision-philosophy/ethical-ai-frameworks.md  - Ethical Constraint Notice; reward ranges (+100 to +1000, -500 to -10,000) with 1 km thresholds; three-question meta-layer check incl. Kantian universalization check. Source: Astroid-miner repo HEAD 3bf786553f0e8e038441eb5e3a7a1ff99e7d3fe0.
+Ruling 3, water graft (byte-identical to repo HEAD files):
+  propulsion-economy-isru/water-delivery-gear-ratio.md            sha256 7c1eea55c6e82b88..., git blob b51fc4bb3ca6
+  propulsion-economy-isru/water-delivery-gear-ratio-PROVENANCE.md sha256 6f4b7f77f4edb4b8..., git blob c9c7c53ce6b5
+  Originator pointer (SpaceOceanCorp, PR 1, commit eb9fb81, source project space-water-logistics) is in the registry.yaml/REGISTRY.md entries and the Discovery.md entry. The two files themselves are unmodified because the provenance record states the note text is unmodified.
+Ruling 4, conductor note (byte-identical to LazarusForgeV0 commit 3109819):
+  propulsion-economy-isru/non-contact-conductor-handling.md       sha256 3b09087f0a4f8e45..., git blob f1a6d607939f
+Registry: registry.yaml (+3 entries), REGISTRY.md (title, count, 3 rows, new Phase 5 section, version sentence), Discovery.md (+3 entries).
+Ruling 5: version strings 0.7.0 -> 0.8.0 (pyproject.toml, src/astroid_miner/__init__.py).
+Ruling 8: build_manifest_v0.08.json (same schema as tools/verify_manifest.py).
+
+REPRODUCE
+build_v0.08.py rebuilds the tree from the V0.07 zip + repo HEAD + the LazarusForgeV0 commit. It was run a second time and reproduced the validated tree and manifest exactly (manifest sha256 prefix 1a696f502faa72a2).
+
+FLAGS FOR REVIEW
+1. Classification values for the water note and its provenance record are PROPOSED by Claude; the conductor note's values are as stated inside that note. Ksarith to confirm.
+2. Discovery.md links use the ksarith/Astroid-miner main raw path (legacy repo). They resolve only after a publish to that path; revisit if a new repository is chosen.
+3. The conductor note contains a link with the trailing-hyphen form Lazarus-Forge- in its own reference list. Left unmodified (byte-identical).
+4. V0.07's REGISTRY.md uses the label "V0.08 extension" for validator hardening inside the V0.07 build. It now collides with the release name. Left unchanged; wording decision needed.
+5. Not done (not in the eight rulings): the Nov 4 repo fixes to Discovery.md/README.md (duplicate terraforming block, stale "Last major update" line, trailing-hyphen Lazarus Forge link). Candidates for a follow-up ruling.
+
+OPEN DECISIONS
+Publishing route (new repository vs legacy), re-snapshot trigger review (MAINT-64/71), scope ruling (Option 1/2/3), classification confirmation.
