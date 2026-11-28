@@ -1,63 +1,57 @@
-# Contributing to Asteroid Mining Concepts
+# Contributing to Astroid-miner
 
-Thank you for considering contributing!  
-This is an open scratch-pad for ideas, calculations, and sketches around asteroid mining and space industrialization.  
-It is deliberately early-stage and incomplete — your input can help make it more useful.
+Thank you for considering a contribution.
+
+Astroid-miner is a long-horizon engineering sketchbook: autonomous asteroid mining, self-replicating industrial swarms, ISRU, energy and propulsion economies, zero-g fabrication, planetary conditioning, and ethically constrained machine intelligence. It is deliberately incomplete. Ideas evolve, contradict, and get revised as assumptions improve.
+
+The repository maintains a strict **epistemic registry** (`registry.yaml` + `REGISTRY.md` + `MODELS.md`). New material should be classifiable against that taxonomy; speculative content is welcome when its authority and validation status are stated honestly.
 
 ## What we welcome
 
-- Corrections to assumptions, math, or logic  
-- Better / more realistic numbers, references, or sources  
-- New calculations, parametric models, or Jupyter notebooks  
-- Diagrams, flowcharts, or architecture sketches (even hand-drawn scans)  
-- Papers, patents, videos, forum threads, or sci-fi references worth including  
-- Criticism — especially if it’s specific and constructive  
-- Alternative approaches, failure modes, or “what if” scenarios  
-- Typos, clearer wording, better organization  
+- Corrections to assumptions, math, or logic
+- Better or more realistic numbers, with provenance when possible
+- New calculations, parametric models, or experiments
+- Diagrams, flowcharts, or architecture sketches
+- Papers, patents, or references worth recording
+- Specific, constructive criticism and alternative approaches
+- Typos, clearer wording, and better organization
+- Tests that catch previously silent failures
 
-You do **not** need to be an expert.  
-One good reference link or one fixed equation is already valuable.
+You do **not** need to be an expert. One good reference or one fixed equation is already valuable.
 
 ## How to contribute
 
 ### Small changes (typos, wording, links)
 
-1. Fork the repo  
-2. Make your change on a new branch  
-3. Open a pull request with a short description  
-4. That’s it
+1. Fork the repository
+2. Make the change on a branch
+3. Open a pull request with a short description
 
-### Larger contributions (new section, model, calculation)
+### Larger contributions (new model, document, or calculation)
 
-1. **Open an issue first** (preferred)  
-   - Describe what you want to add  
-   - Link any existing work (paper, notebook, sketch)  
-   - We can discuss scope & placement before you write code
+1. **Open an issue first** (preferred) so scope and placement can be discussed
+2. Or open a pull request directly if you prefer
+   - Place new content in the most logical existing folder (or propose a new one)
+   - Include a short “why this matters” note at the top
+   - If the work introduces executable models, add or update a registry entry and, where practical, a contract test
 
-2. Or jump straight to a pull request if you prefer  
-   - Put new content in the most logical folder (or suggest a new one)  
-   - Include a short “why this matters” paragraph at the top  
-   - Add yourself to the contributors list if you want credit
+### Code
 
-### Code & notebooks
+- Python 3.9+ (see `pyproject.toml`)
+- Keep dependencies minimal; currently only `numpy` is required for the core package
+- Prefer the existing package layout under `src/astroid_miner/`
+- New executable models should declare parameter provenance in `parameters/` rather than hard-coding unexplained constants
+- Run the registry validator after structural changes:
 
-- Use Python 3 (preferably 3.10+)  
-- Jupyter notebooks are very welcome (clear cells, comments, plots)  
-- Keep dependencies minimal (numpy, pandas, matplotlib, poliastro if orbital)  
-- No external APIs or paid services  
-- Add a short header comment: purpose, assumptions, units, limitations
+```bash
+PYTHONPATH=src python3 tools/validate_registry.py
+```
 
-### References & reading list
+### Documentation
 
-- Add to `references-and-reading/must_read_papers_and_books.md`  
-- One-line description + link + why it’s useful  
-- Prefer open-access or arXiv when possible
-
-### Diagrams & visuals
-
-- Mermaid for flowcharts & simple diagrams is ideal (renders in GitHub)  
-- Draw.io / Excalidraw / ASCII art / scanned sketches are all fine  
-- Name files clearly (e.g., `mass_flow_sankey_v1.drawio`)
+- Prefer kebab-case filenames for new markdown (consistent with the rest of the tree)
+- Cross-links may be relative paths or the existing GitHub raw style used in Discovery.md
+- When adding a document that should appear in the inventory, update `registry.yaml` (and ideally `REGISTRY.md`)
 
 ## Code of Conduct
 
@@ -66,9 +60,8 @@ No personal attacks, no spam, no crypto/NFT promotion.
 
 ## Questions?
 
-Just open an issue — even if it’s “I don’t know where to put this” or “is this idea crazy?”  
-We’re all learning.
+Open an issue. We’re all learning.
 
-Thanks for helping move the ball forward ☄️
+Thanks for helping move the work forward.
 
-Last updated: January 2026
+Last updated: August 2026
