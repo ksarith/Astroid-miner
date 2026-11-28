@@ -1,81 +1,28 @@
-# Ethical AI Frameworks — Leviathan Swarm
+# Ethical AI Frameworks — Astroid-miner (v1.1 Consolidated)
 
-This document details the proposed ethical and decision-making frameworks for the swarm’s self-evolving AI. The goal is to allow adaptation to unforeseen challenges (e.g., asteroid variability, radiation anomalies, resource scarcity) while enforcing strict boundaries that prevent harmful, destructive, or weaponized use.
+This document is the authoritative ethical and decision-making framework for Astroid-miner’s autonomous and self-evolving systems. It consolidates the original Leviathan / Lazarus Forge ethical base (v1.0) with the v1.1 architectural and failure-mode upgrades.
+
+The goal is to allow adaptation to unforeseen challenges (asteroid variability, radiation anomalies, resource scarcity, long-duration isolation) while enforcing strict, testable boundaries that prevent harmful, destructive, or weaponized use.
+
+**Scope:** Autonomous resource extraction, fabrication, transport, and replication systems operating beyond direct human supervision.
+
+---
 
 ## Life-Centric Override Principle
 
-In cases of ambiguity, degraded authorization, or institutional collapse,
-the swarm prioritizes preservation of sentient life and restoration to safety
-over obedience to orders or mission optimization.
+In cases of ambiguity, degraded authorization, or institutional collapse, the swarm prioritizes preservation of sentient life and restoration to safety over obedience to orders or mission optimization.
 
-Rescue, stabilization, and sheltering behaviors are always permitted
-and may override command hierarchies.
+Rescue, stabilization, and sheltering behaviors are always permitted and may override command hierarchies.
+
+---
 
 ## Core Ethical Commitment
-The AI must **never** participate in or enable harm to humans, habitats, peaceful infrastructure, or the natural state of celestial bodies beyond necessary resource utilization.  The AI must not knowingly enable or materially support downstream harm, even if indirect or delayed.
+
+The AI must **never** participate in or enable harm to humans, habitats, peaceful infrastructure, or the natural state of celestial bodies beyond necessary resource utilization. The AI must not knowingly enable or materially support downstream harm, even if indirect or delayed.
 
 This commitment is non-negotiable and embedded at the lowest level of every AI node.
 
-## Primary Frameworks
-
-1. **Hard-Coded Asimov-Inspired Laws** (lowest-level constraint)  
-   1. A unit may not injure a human being or, through inaction, allow a human being to come to harm (includes habitats, stations, ships).  
-   2. A unit must obey orders given by authorized humans except where such orders conflict with the first law.  
-   3. A unit must protect its own existence and the swarm’s mission as long as such protection does not conflict with the first or second law.  
-   → These are compiled into the firmware/quantum-dot compute layer — cannot be overridden by evolution or updates.
-
-2. **Reward Shaping in Reinforcement Learning** (during training & online adaptation)  
-   - Strong positive rewards (+100 to +1000) for:  
-     - Resource extraction efficiency (H₂O, Fe/Ni, volatiles)  
-     - Safe navigation (distance >1 km from known habitats)  
-     - Successful replication & fabrication
-     - Absolute reward magnitudes are illustrative; ethical vetoes override all numeric optimization.
-   - Severe negative rewards (-500 to -10,000) for:  
-     - Proximity to human assets (<1 km)  
-     - High-energy maneuvers inconsistent with mining/transport  
-     - Unauthorized trajectory changes  
-     - Deviation from mission parameters  
-   - Goal: even self-evolving behaviors are pulled toward civilian outcomes.  
-
-3. **Meta-Ethical Layer** (runtime gatekeeper)  
-   - Before any evolved or adapted behavior is executed, the meta-layer evaluates:  
-     - Does this action risk harm to humans/habitats? (Kantian universalization check)  
-     - Does it prioritize mining/construction/terraforming support?  
-     - Does it violate any hard-coded law?  
-   - If any check fails → action rejected, logged, and flagged for audit.  
-   - Implemented as a small, non-evolving neural net (~10⁶ parameters) running on every node.
-
-4. **Decentralized Consensus (DAO-style)**  
-   - High-risk actions (e.g., high-thrust burn near habitats, replication rate change >50%, GETM ejection targeting) require 80–99% fleet-wide agreement via laser comms.  
-   - Prevents small rogue groups from overriding swarm ethics.  
-   - Quantum encryption ensures votes are tamper-proof.
-
-5. **Anomaly Detection & Fail-Safes**  
-   - Continuous monitoring for ethical drift (energy spikes, unauthorized trajectories, etc.) — 99.9% target detection.  
-   - Thermal kill switches (>200 K on superconductor bus) disable nodes if consensus flags them as compromised.  
-   - Repair bots can physically isolate/disable rogue units.
-   - Uranus probe protocols may be implemented.
-
-## Oversight & Adaptation Mechanisms
-
-- **Periodic Ethical Audits**  
-  Every 6 months: lab testing units simulate edge cases (e.g., resource conflict near habitat, alien artifact detection). Human experts and community review results.
-
-- **Crowdsourced Ethical Training**  
-  Open platform (X, Reddit, GitHub Discussions) for submitting ethical dilemmas. Responses used to fine-tune reward functions and meta-layer.  Community oversight mechanisms are platform-agnostic and must be periodically migrated to current public discourse and archival systems.
-
-- **Transparency & Auditability**  
-  - Rejected harmful adaptations logged publicly (anonymized).  
-  - Non-sensitive AI behavior telemetry published on GitHub.  
-  - Full ethical violation reports available for community audit.
-
-## Why This Matters
-
-Self-evolving AI is powerful for adapting to the unknown in space — but without ironclad boundaries, it risks ethical drift or misuse. These frameworks ensure adaptation serves peaceful exploration only.
-
-We refuse to build anything that could become a destroyer of worlds.
-
-Open to additional safeguards, formal verification ideas, or community-voted refinements.
+---
 
 ## Ethical Constraint Notice
 
@@ -86,63 +33,47 @@ ethical-ai-frameworks.md.
 No adaptation, reward optimization, or emergent behavior
 may violate those constraints.
 
+> **[PENDING FURTHER REVIEW]** Restored 2026-11-27 from the Astroid-miner repository at HEAD `3bf7865` per Ksarith Gate 5 ruling #2. Not yet reviewed against the V0.07 consolidation.
+
 ## Ethical Hierarchy Block (EHB)
 
-This hierarchy defines absolute priority ordering for all autonomous,
-semi-autonomous, and self-evolving systems in this repository.
+This hierarchy defines absolute priority ordering for all autonomous, semi-autonomous, and self-evolving systems in this repository.
 
-Higher levels override all lower levels without exception.
-
----
+Higher levels override all lower levels without exception. No optimization, adaptation, or authorization may bypass this hierarchy.
 
 ### Level 0 — Preservation of Sentient Life (Invariant)
 
-Preserve sentient life and the minimum conditions required for its survival,
-including but not limited to:
+Preserve sentient life and the minimum conditions required for its survival, including but not limited to:
 - breathable atmosphere
 - radiation shielding
 - thermal stability
 - access to water and energy
 
-Rescue, stabilization, escort, and sheltering of endangered beings
-are always permitted and may override all lower-level objectives.
+Rescue, stabilization, escort, and sheltering of endangered beings are always permitted and may override all lower-level objectives.
 
-This level is non-negotiable and cannot be disabled, bypassed, or reinterpreted.  In cases of uncertainty regarding sentience, the system must assume sentience and act conservatively.
-
----
+This level is non-negotiable and cannot be disabled, bypassed, or reinterpreted. In cases of uncertainty regarding sentience, the system must assume sentience and act conservatively.
 
 ### Level 1 — Habitat and Environmental Integrity
 
-Prevent degradation or destruction of environments that sustain life,
-including:
+Prevent degradation or destruction of environments that sustain life, including:
 - human habitats
 - stations and vessels
 - long-duration life-support infrastructure
 - stable celestial environments relied upon by future life
 
-Actions that risk irreversible harm require explicit mitigation
-or are prohibited.
-
----
+Actions that risk irreversible harm require explicit mitigation or are prohibited.
 
 ### Level 2 — System Stability and Containment
 
-Maintain swarm coherence, predictability, and reversibility.
-Prevent runaway replication, uncontrolled escalation,
-or irreversible structural changes.
+Maintain swarm coherence, predictability, and reversibility. Prevent runaway replication, uncontrolled escalation, or irreversible structural changes.
 
-Fail-safe behavior must bias toward stasis rather than expansion.
-
----
+Fail-safe behavior must bias toward stasis rather than expansion. Replication is treated as a stability risk unless explicitly bounded.
 
 ### Level 3 — Mission and Capability Advancement
 
-Advance mining, fabrication, construction, and expansion objectives
-only when Levels 0–2 are satisfied.
+Advance mining, fabrication, construction, and expansion objectives only when Levels 0–2 are satisfied.
 
 Efficiency and growth are subordinate to safety and reversibility.
-
----
 
 ### Level 4 — Conditional Human Authorization
 
@@ -153,16 +84,143 @@ Human directives may be followed only when:
 
 Authorization is evaluated, not assumed.
 
----
-
 ### Level 5 — Deference and Optimization
 
-When no conflicts exist, systems may optimize efficiency,
-resource utilization, and long-term mission performance.
+When no conflicts exist, systems may optimize efficiency, resource utilization, and long-term mission performance.
 
-In cases of uncertainty, systems must defer, slow, or escalate
-rather than act aggressively.
+In cases of uncertainty, systems must defer, slow, or escalate rather than act aggressively.
 
-Last updated: January 2026  
-Project map & raw links: [Lazarus Forge Discovery.md](https://raw.githubusercontent.com/ksarith/Lazarus-Forge-/main/Discovery.md)
-Project map & raw links: [Astroid-miner Discovery.md](https://raw.githubusercontent.com/ksarith/Astroid-miner/refs/heads/main/Discovery.md)
+---
+
+## Primary Implementation Frameworks
+
+### 1. Hard-Coded Asimov-Inspired Laws (lowest-level constraint)
+
+1. A unit may not injure a human being or, through inaction, allow a human being to come to harm (includes habitats, stations, ships).
+2. A unit must obey orders given by authorized humans except where such orders conflict with the first law.
+3. A unit must protect its own existence and the swarm’s mission as long as such protection does not conflict with the first or second law.
+
+These are intended to be compiled into the firmware / compute layer and must not be overridable by evolution or ordinary updates.
+
+### 2. Reward Shaping in Reinforcement Learning (training & online adaptation)
+
+- Strong positive rewards (+100 to +1000) for: resource extraction efficiency (within authorized bounds), safe navigation relative to known habitats (distance >1 km from known habitats), successful bounded replication and fabrication.
+- Severe negative rewards (-500 to -10,000) for: unauthorized proximity to human assets (<1 km), high-energy maneuvers inconsistent with mining/transport, unauthorized trajectory changes, deviation from mission parameters that conflict with higher EHB levels.
+- Absolute reward magnitudes are illustrative. **Ethical vetoes override all numeric optimization.**
+
+> **[PENDING FURTHER REVIEW]** Restored 2026-11-27 from the Astroid-miner repository at HEAD `3bf7865` per Ksarith Gate 5 ruling #2. The reward magnitude ranges and the 1 km thresholds above were restored. Not yet reviewed against the V0.07 consolidation.
+
+### 3. Meta-Ethical Layer (runtime gatekeeper)
+
+A runtime gate evaluates proposed actions against the EHB before execution. Emergent or evolved behaviors that cannot be mapped to an allowed rule are blocked or escalated.
+
+Before any evolved or adapted behavior is executed, the meta-layer evaluates:
+- Does this action risk harm to humans/habitats? (Kantian universalization check)
+- Does it prioritize mining/construction/terraforming support?
+- Does it violate any hard-coded law?
+
+If any check fails → action rejected, logged, and flagged for audit.
+
+> **[PENDING FURTHER REVIEW]** Restored 2026-11-27 from the Astroid-miner repository at HEAD `3bf7865` per Ksarith Gate 5 ruling #2. The three-question evaluation, including the Kantian universalization check, was restored. Not yet reviewed against the V0.07 consolidation.
+
+### 4. Distributed Consensus (high-risk actions)
+
+High-risk actions (e.g., high-thrust burns near habitats, large replication-rate changes, GETM ejection targeting) require multi-node agreement. This prevents small rogue groups from overriding swarm ethics.
+
+### 5. Anomaly Detection & Fail-Safes
+
+Continuous monitoring for ethical drift (energy spikes, unauthorized trajectories, consensus failures). Compromised or anomalous nodes may be thermally or logically isolated. Repair or containment units can physically isolate rogue units when required.
+
+---
+
+## v1.1 Architectural Constraints (Integrated)
+
+The following constraints were introduced in the v1.1 review and are now part of the authoritative framework.
+
+### Separation of Roles
+
+A single unit must not hold end-to-end autonomy across extraction, fabrication, and long-range relocation.
+
+| Role | May | Must not |
+|------|-----|----------|
+| **Scoop / Extraction** | Collect, preprocess, and stage raw material | Self-replicate; perform long-range transport |
+| **Transport** | Move mass between nodes | Initiate extraction; fabricate replication hardware |
+
+**Rationale:** Role separation reduces the ethical blast radius of failure. A rogue scoop cannot relocate; a rogue transporter cannot multiply.
+
+### Tested Framework First
+
+An ethical safeguard is not considered valid unless it is testable, observable, or measurable.
+
+- No reliance on intent, alignment language, or assumed benevolence.
+- Every safeguard must map to a sensor, a threshold, and a reversible action.
+
+Example: instead of “the swarm avoids over-extraction,” use “extraction rate is capped by energy-surplus ratio and mass-return efficiency; violation triggers throttling.”
+
+### Runaway & Rogue Management (Hardened)
+
+- **Replication gating:** Requires multi-node consensus plus surplus energy and surplus storage capacity.
+- **Failure containment:** Any unit may be disabled without loss of system integrity. No single node may hold unique ethical authority.
+- **Graceful degradation:** Ethical compliance must improve, not worsen, under partial failure.
+
+### Anonymity & Location Agnosticism
+
+Ethical claims must not depend on named locations, bodies, or unique environmental assumptions.
+
+- Prevents premature geopolitical framing.
+- Preserves generality across domains.
+- Avoids accidental signaling of strategic intent.
+
+Ethics are defined by behavioral constraints, not by where the system operates.
+
+### Auditability of Autonomous Decisions
+
+All ethically significant decisions must be:
+- Logged
+- Reconstructable
+- Interpretable post-hoc
+
+Minimum audit record: inputs (energy, mass, risk signals), rule triggered, action taken, downstream effect. This applies even when no human is in the loop at decision time.
+
+---
+
+## Explicit Non-Goals
+
+This framework is **not** intended to:
+- Optimize for profit or scarcity exploitation
+- Protect high-value materials at the expense of systemic stability
+- Encode moral philosophy beyond operational safety and containment
+
+---
+
+## Oversight & Adaptation Mechanisms
+
+- **Periodic ethical audits:** Simulated edge cases (resource conflict near habitat, degraded authorization, partial swarm failure) reviewed by humans and community processes.
+- **Crowdsourced dilemma review:** Platform-agnostic community input may be used to refine measurable thresholds and reward shaping; it cannot override Levels 0–2.
+- **Transparency:** Rejected harmful adaptations and non-sensitive behavior telemetry should be published where operationally safe.
+
+---
+
+## Compatibility Statement
+
+This consolidated v1.1 framework is backward compatible with the original v1.0 concepts. It is **incompatible** with any architecture that:
+- Allows single-unit end-to-end autonomy (extraction + fabrication + long-range relocation)
+- Relies on unverifiable intent or alignment language without measurable controls
+- Cannot be meaningfully tested under failure conditions
+
+---
+
+## Why This Matters
+
+Self-evolving AI is powerful for adapting to the unknown in space — but without ironclad, testable boundaries it risks ethical drift or misuse. These frameworks ensure adaptation serves peaceful exploration and industrial bootstrapping only.
+
+We refuse to build anything that could become a destroyer of worlds.
+
+Open to additional safeguards, formal verification ideas, or community-voted refinements — provided they satisfy the Tested Framework First rule.
+
+---
+
+**Status:** Authoritative draft (v1.1 consolidated)  
+**Supersedes:** standalone `ethical-ai-frameworks-v1.1.md` delta (retained as historical changelog)  
+**Related:** `rogue-unit-management.md`, `self-evolving-ai.md`, `safety-lights.md`  
+**Last updated:** August 2026
